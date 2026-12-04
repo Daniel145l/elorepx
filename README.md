@@ -147,7 +147,7 @@ elorepx/
 | Autenticação | Supabase Auth |
 | IA (LLM) | DeepSeek API, via padrão Strategy |
 | APIs externas | NASA Open APIs (RF-17) |
-| Hospedagem | Frontend na Vercel · Backend: [informar] |
+| Hospedagem | Frontend na Vercel · Backend no Render |
 
 ---
 
